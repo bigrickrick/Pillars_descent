@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7a7ccc01f5d5dd4983bc007afb10052, type: 3}
+  m_Name: HeroMage
+  m_EditorClassIdentifier: Assembly-CSharp::EntityData
+  MaxHealth: 10
+  Name: Hero mage
+  sprite: {fileID: 1457491203435894738, guid: e1700d4fb2487cb4f899d999203b522b, type: 3}
+  Isplayer: 1
+  controller: {fileID: 9100000, guid: a5c8dfdacccdf9846adff34c5b9bbfee, type: 2}
+  ActionList:
+  - {fileID: 11400000, guid: cf06c2d52ccff034193610e2f6432795, type: 2}
