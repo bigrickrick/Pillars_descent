@@ -2,6 +2,7 @@ using NUnit.Framework;
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
+using UnityEditorInternal;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.PlayerLoop;
@@ -22,6 +23,7 @@ public class QuickTimeEvent : MonoBehaviour
     private float KeyPressDelayTime = 0f;
     private bool qteFinished = false;
 
+    
     private int success = 0;
 
     public static QuickTimeEvent Instance;
@@ -88,6 +90,7 @@ public class QuickTimeEvent : MonoBehaviour
                 spawnedPointers.RemoveAt(0);
                 Destroy(pointer.gameObject);
                 Debug.Log("Fail");
+                
 
             }
         }

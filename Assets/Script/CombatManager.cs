@@ -16,12 +16,16 @@ public class CombatManager : MonoBehaviour
     private bool IsPlayerTurn = false;
     private int CurrentTurn = 0;
     private Entity currententity;
-    private bool playerHasActed;
+    private bool EntityHasActed;
+
+    //Delay in between most segments 
+    private float SegmentDelay = 0.5f;
+
+    
     private void Start()
     {
         Instance = this;
         SetUpField();
-       
         currententity = TurnOrder[CurrentTurn];
         Debug.Log("Begin combat");
         StartCoroutine(DoTurn());
@@ -48,20 +52,24 @@ public class CombatManager : MonoBehaviour
             Debug.Log(currententity.GetName() + " turn!");
             Debug.Log(currententity.GetName() + " does something!");
             yield return StartCoroutine(ReturnRandomAction(GetActions(currententity)).Active(currententity));
+
+            yield return new WaitForSeconds(SegmentDelay);
+
             NextTurn();
         }
         else
         {
-            Debug.Log("Player turn!");
+            Debug.Log(currententity.GetName() + " turn!");
             IsPlayerTurn = true;
             GameManager.Instance.EnableMouse();
 
             // Wait until the player does something
-            yield return new WaitUntil(() => playerHasActed);
+            yield return new WaitUntil(() => EntityHasActed);
             yield return StartCoroutine(AbilityManager.instance.ReturnSelectedAction().Active(currententity));
 
+            yield return new WaitForSeconds(SegmentDelay);
 
-            playerHasActed = false;
+            EntityHasActed = false;
             IsPlayerTurn = false;
 
             NextTurn();
@@ -71,7 +79,7 @@ public class CombatManager : MonoBehaviour
     
     public void SetPlayerHasActed()
     {
-        playerHasActed = true;
+        EntityHasActed = true;
     }
     public bool ReturnIsplayerTurn()
     {
@@ -102,6 +110,6 @@ public class CombatManager : MonoBehaviour
     }
     public void EndCombat()
     {
-        //Ends combat and goes to 
+        //Ends combat and goes to exploration or something 
     }
 }
