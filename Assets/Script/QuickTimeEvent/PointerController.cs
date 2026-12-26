@@ -1,5 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
+
 
 public class PointerController : MonoBehaviour
 {
@@ -16,6 +18,7 @@ public class PointerController : MonoBehaviour
     {
         pointerTransform = GetComponent<RectTransform>();
         pointerTransform.position = pointA.position;
+        
         targetPosition = pointB.position;
     }
 
@@ -41,5 +44,10 @@ public class PointerController : MonoBehaviour
         float pointerX = pointerTransform.position.x;
 
         return pointerX >= safeLeft && pointerX <= safeRight;
+    }
+
+    public void MakePointerRedFailure()
+    {
+        gameObject.GetComponent<Image>().color = Color.red;
     }
 }

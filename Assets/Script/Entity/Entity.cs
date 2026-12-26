@@ -94,14 +94,30 @@ public class Entity : MonoBehaviour
 
     public IEnumerator PlayAnimation(string name)
     {
-        Debug.Log("Animation played: " + name);
+        Debug.Log("Starting animation: " + name);
+
+        if (animator == null)
+        {
+            Debug.LogError("Animator is null!");
+            yield break;
+        }
+
+        // Trigger the animation
         animator.SetTrigger(name);
 
-        yield return null;
+        
         yield return new WaitUntil(() =>
-            animator.GetCurrentAnimatorStateInfo(0).normalizedTime >= 1f &&
             animator.IsInTransition(0)
         );
-       
+
+        Debug.Log("Animation transition completed");
+
+        // Wait for the animation to finish
+        yield return new WaitUntil(() =>
+            animator.GetCurrentAnimatorStateInfo(0).normalizedTime >= 1f ||
+            animator.IsInTransition(0)
+        );
+
+        Debug.Log("Animation finished: " + name);
     }
 }

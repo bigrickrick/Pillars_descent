@@ -15,9 +15,13 @@ public class MeleeStrike : Action
 
         yield return QuickTimeEvent.Instance.CreateQuickTime();
 
-        yield return PlayActionAnimation("MeleeAttack", parent);
         
-        parent.GettargetEntity().RecieveDamage(QuickTimeEvent.Instance.GetSuccess());
+
+        yield return parent.PlayAnimation("MeleeAttack");
+
+        parent.GettargetEntity().RecieveDamage(
+            QuickTimeEvent.Instance.GetSuccess()
+        );
         yield return parent.GettargetEntity().PlayAnimation("Damaged");
 
         Debug.Log(parent + " Performs strike to " +
