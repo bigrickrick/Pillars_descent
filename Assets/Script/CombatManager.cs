@@ -1,4 +1,5 @@
 using NUnit.Framework;
+using RoamMoon.SimpleOutline;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -40,11 +41,14 @@ public class CombatManager : MonoBehaviour
         {
             GameManager.Instance.DisableMouse();
 
+            currententity.GettargetEntity().GetComponent<SpriteOutlineEffect>().enabled = true;
             Debug.Log(currententity.GetName() + " turn!");
             Debug.Log(currententity.GetName() + " does something!");
+
             yield return StartCoroutine(ReturnRandomAction(GetActions(currententity)).Active(currententity));
 
             yield return new WaitForSeconds(SegmentDelay);
+            currententity.GettargetEntity().GetComponent<SpriteOutlineEffect>().enabled = false;
 
             NextTurn();
         }
@@ -56,10 +60,11 @@ public class CombatManager : MonoBehaviour
 
             // Wait until the player does something
             yield return new WaitUntil(() => EntityHasActed);
+            currententity.GettargetEntity().GetComponent<SpriteOutlineEffect>().enabled = true;
             yield return StartCoroutine(AbilityManager.instance.ReturnSelectedAction().Active(currententity));
 
             yield return new WaitForSeconds(SegmentDelay);
-
+            currententity.GettargetEntity().GetComponent<SpriteOutlineEffect>().enabled = false;
             EntityHasActed = false;
             IsPlayerTurn = false;
 
@@ -141,7 +146,7 @@ public class CombatManager : MonoBehaviour
         int i = 0;
         foreach (Entity enemy in EnemyList)
         {
-            if (i > HeroList.Count)
+            if (i >= HeroList.Count)
             {
                 i = 0;
             }
@@ -152,7 +157,7 @@ public class CombatManager : MonoBehaviour
         i = 0;
         foreach (Entity hero in HeroList)
         {
-            if (i > EnemyList.Count)
+            if (i >= EnemyList.Count)
             {
                 i = 0;
             }

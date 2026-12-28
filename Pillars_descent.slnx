@@ -1,3 +1,5 @@
 ﻿<Solution>
   <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="RoamMoon.SimpleOutline.Editor.csproj" />
+  <Project Path="RoamMoon.SimpleOutline.csproj" />
 </Solution>
