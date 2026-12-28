@@ -48,7 +48,7 @@ public class CombatManager : MonoBehaviour
             yield return StartCoroutine(ReturnRandomAction(GetActions(currententity)).Active(currententity));
 
             yield return new WaitForSeconds(SegmentDelay);
-            currententity.GettargetEntity().GetComponent<SpriteOutlineEffect>().enabled = false;
+            currententity.GettargetEntity().ToggleOutlineEntity();
 
             NextTurn();
         }
@@ -64,7 +64,7 @@ public class CombatManager : MonoBehaviour
             yield return StartCoroutine(AbilityManager.instance.ReturnSelectedAction().Active(currententity));
 
             yield return new WaitForSeconds(SegmentDelay);
-            currententity.GettargetEntity().GetComponent<SpriteOutlineEffect>().enabled = false;
+            currententity.GettargetEntity().ToggleOutlineEntity();
             EntityHasActed = false;
             IsPlayerTurn = false;
 
