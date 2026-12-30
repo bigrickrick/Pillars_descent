@@ -1,4 +1,5 @@
 using RoamMoon.SimpleOutline;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
@@ -103,7 +104,22 @@ public class Entity : MonoBehaviour
     public void RecieveDamage(int damage)
     {
         CurrentHealth -= damage;
+        if (CurrentHealth <= 0)
+        {
+            CombatManager.Instance.EntityHasDied(this);
+        }
+        else
+        {
+            StartCoroutine(PlayAnimation("Damaged"));
+        }
 
+    }
+
+    public IEnumerator WaitUntilIdle()
+    {
+        yield return new WaitUntil(() =>
+            animator.GetCurrentAnimatorStateInfo(0).IsName("Idle")
+        );
     }
 
     public IEnumerator PlayAnimation(string name)
