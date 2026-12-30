@@ -1,5 +1,7 @@
+using RoamMoon.SimpleOutline;
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 
@@ -19,6 +21,11 @@ public class Entity : MonoBehaviour
     protected virtual void Awake()
     {
         SetData();
+        //add missing outlineComponent
+        if(this.GetComponent<SpriteOutlineEffect>() == null)
+        {
+            this.AddComponent<SpriteOutlineEffect>();
+        }
     }
     
 
@@ -52,6 +59,13 @@ public class Entity : MonoBehaviour
     public void Settarget(Entity target)
     {
        this.target = target;
+    }
+
+    // Toggle the outline of the entity
+    public void ToggleOutlineEntity()
+    {
+        SpriteOutlineEffect outline = GetComponent<SpriteOutlineEffect>();
+        outline.enabled = !outline.enabled;
     }
 
     public int GetMaxHealth()

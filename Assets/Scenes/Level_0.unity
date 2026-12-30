@@ -2567,10 +2567,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0c9a56e5c0e9bac43be90ac1958e39ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CombatManager
-  Enemy: {fileID: 54229063}
-  Hero: {fileID: 311111802}
-  SideA: {fileID: 139325371}
-  SideB: {fileID: 531958500}
+  EnemyList:
+  - {fileID: 54229063}
+  HeroList:
+  - {fileID: 311111802}
+  SideA:
+  - {fileID: 139325371}
+  SideB:
+  - {fileID: 531958500}
 --- !u!4 &1850034872
 Transform:
   m_ObjectHideFlags: 0

@@ -1,17 +1,18 @@
 using NUnit.Framework;
+using RoamMoon.SimpleOutline;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class CombatManager : MonoBehaviour
 {
-    public Entity Enemy;
-    public Entity Hero;
+    public List<Entity> EnemyList;
+    public List<Entity> HeroList;
 
     public static CombatManager Instance;
 
-    public Transform SideA;
-    public Transform SideB;
+    public List<Transform> SideA;
+    public List<Transform> SideB;
     private List<Entity> TurnOrder = new List<Entity>();
     private bool IsPlayerTurn = false;
     private int CurrentTurn = 0;
@@ -26,34 +27,28 @@ public class CombatManager : MonoBehaviour
     {
         Instance = this;
         SetUpField();
+        SetTargets();
+        SetUpTurns();
         currententity = TurnOrder[CurrentTurn];
         Debug.Log("Begin combat");
         StartCoroutine(DoTurn());
         
     }
-
-    public void SetUpField()
-    {
-        Enemy.transform.position = SideA.position;
-        Hero.transform.position = SideB.position;
-        Hero.Settarget(Enemy);
-        Enemy.Settarget(Hero);
-        TurnOrder.Add(Hero);
-        TurnOrder.Add(Enemy);
-        //Get data 
-        
-    }
+  
     private IEnumerator DoTurn()
     {
         if (!currententity.GetIsPlayer())
         {
             GameManager.Instance.DisableMouse();
 
+            currententity.GettargetEntity().GetComponent<SpriteOutlineEffect>().enabled = true;
             Debug.Log(currententity.GetName() + " turn!");
             Debug.Log(currententity.GetName() + " does something!");
+
             yield return StartCoroutine(ReturnRandomAction(GetActions(currententity)).Active(currententity));
 
             yield return new WaitForSeconds(SegmentDelay);
+            currententity.GettargetEntity().ToggleOutlineEntity();
 
             NextTurn();
         }
@@ -65,10 +60,11 @@ public class CombatManager : MonoBehaviour
 
             // Wait until the player does something
             yield return new WaitUntil(() => EntityHasActed);
+            currententity.GettargetEntity().GetComponent<SpriteOutlineEffect>().enabled = true;
             yield return StartCoroutine(AbilityManager.instance.ReturnSelectedAction().Active(currententity));
 
             yield return new WaitForSeconds(SegmentDelay);
-
+            currententity.GettargetEntity().ToggleOutlineEntity();
             EntityHasActed = false;
             IsPlayerTurn = false;
 
@@ -107,6 +103,68 @@ public class CombatManager : MonoBehaviour
         int index = Random.Range(0, actions.Count);
 
         return actions[index];
+    }
+
+    //Add each enity in the turn order
+    private void SetUpTurns()
+    {
+        foreach (Entity hero in HeroList)
+        {
+            TurnOrder.Add(hero);
+
+        }
+        foreach (Entity enemy in EnemyList)
+        {
+            TurnOrder.Add(enemy);
+        }
+
+
+    }
+    //Put each target in a place in the battle field
+    private void SetUpField()
+    {
+        int i = 0;
+        foreach (Entity enemy in EnemyList)
+        {
+            enemy.transform.position = SideA[i].position;
+
+            ++i;
+        }
+
+        i = 0;
+        foreach (Entity hero in HeroList)
+        {
+            hero.transform.position = SideB[i].position;
+            ++i;
+        }
+
+
+    }
+    //Gives each entity a starting target
+    private void SetTargets()
+    {
+        int i = 0;
+        foreach (Entity enemy in EnemyList)
+        {
+            if (i >= HeroList.Count)
+            {
+                i = 0;
+            }
+            enemy.Settarget(HeroList[i]);
+            ++i;
+
+        }
+        i = 0;
+        foreach (Entity hero in HeroList)
+        {
+            if (i >= EnemyList.Count)
+            {
+                i = 0;
+            }
+            hero.Settarget(EnemyList[i]);
+            ++i;
+
+        }
     }
     public void EndCombat()
     {
