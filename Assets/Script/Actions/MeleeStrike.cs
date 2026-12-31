@@ -22,7 +22,7 @@ public class MeleeStrike : Action
         parent.GettargetEntity().RecieveDamage(
             QuickTimeEvent.Instance.GetSuccess()
         );
-        yield return parent.GettargetEntity().PlayAnimation("Damaged");
+        //yield return parent.GettargetEntity().PlayAnimation("Damaged");
 
         Debug.Log(parent + " Performs strike to " +
                   parent.GettargetEntity() +

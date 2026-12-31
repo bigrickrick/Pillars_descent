@@ -3,7 +3,7 @@ using RoamMoon.SimpleOutline;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-
+using System;
 public class CombatManager : MonoBehaviour
 {
     public List<Entity> EnemyList;
@@ -20,9 +20,12 @@ public class CombatManager : MonoBehaviour
     private bool EntityHasActed;
 
     //Delay in between most segments 
-    private float SegmentDelay = 0.5f;
+    private float SegmentDelay = 1.5f;
 
-    
+    //Event when an entity
+    public event EventHandler OnEntityDeath;
+
+
     private void Start()
     {
         Instance = this;
@@ -30,11 +33,44 @@ public class CombatManager : MonoBehaviour
         SetTargets();
         SetUpTurns();
         currententity = TurnOrder[CurrentTurn];
+        OnEntityDeath += CombatManager_OnEntityDeath;
         Debug.Log("Begin combat");
         StartCoroutine(DoTurn());
         
     }
-  
+
+    //Is called when an entity dies and starts a coroutine
+    private void CombatManager_OnEntityDeath(object sender, EventArgs e)
+    {
+        Entity deadEntity = sender as Entity;
+
+        if (deadEntity == null)
+            return;
+
+        StartCoroutine(HandleEntityDeath(deadEntity));
+    }
+
+    //Coroutine that while play the entity death animation as well as removing the entity from the fight.
+    private IEnumerator HandleEntityDeath(Entity deadEntity)
+    {
+        Debug.Log(deadEntity.GetName() + " has died!");
+        yield return deadEntity.PlayAnimation("Damaged");
+        //yield return new WaitForSeconds(0.5f);
+
+        TurnOrder.Remove(deadEntity);
+
+        if (deadEntity.GetIsPlayer())
+            HeroList.Remove(deadEntity);
+        else
+            EnemyList.Remove(deadEntity);
+
+        Destroy(deadEntity.gameObject);
+    }
+
+    public void EntityHasDied(Entity entity)
+    {
+        OnEntityDeath?.Invoke(entity, EventArgs.Empty);
+    }
     private IEnumerator DoTurn()
     {
         if (!currententity.GetIsPlayer())
@@ -46,7 +82,9 @@ public class CombatManager : MonoBehaviour
             Debug.Log(currententity.GetName() + " does something!");
 
             yield return StartCoroutine(ReturnRandomAction(GetActions(currententity)).Active(currententity));
+            //Add somthing that continues the rest of the code only if all animations have finish
 
+            yield return StartCoroutine(currententity.WaitUntilIdle());
             yield return new WaitForSeconds(SegmentDelay);
             currententity.GettargetEntity().ToggleOutlineEntity();
 
@@ -100,7 +138,7 @@ public class CombatManager : MonoBehaviour
         if (actions == null || actions.Count == 0)
             return null;
 
-        int index = Random.Range(0, actions.Count);
+        int index = UnityEngine.Random.Range(0, actions.Count);
 
         return actions[index];
     }
@@ -169,5 +207,7 @@ public class CombatManager : MonoBehaviour
     public void EndCombat()
     {
         //Ends combat and goes to exploration or something 
+
+
     }
 }
