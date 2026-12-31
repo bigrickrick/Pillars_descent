@@ -1,0 +1,372 @@
+fileFormatVersion: 2
+guid: 0f9141d2887e4c94aa78a5e23946ee11
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1649277214921655548
+    second: UI_QuickTimeEvent_0
+  - first:
+      213: 3209019402310676626
+    second: UI_QuickTimeEvent_1
+  - first:
+      213: 2891203177317714199
+    second: UI_QuickTimeEvent_2
+  - first:
+      213: 4115903652956574747
+    second: UI_QuickTimeEvent_3
+  - first:
+      213: 214699688237790951
+    second: UI_QuickTimeEvent_4
+  - first:
+      213: -6467232645690395850
+    second: UI_QuickTimeEvent_5
+  - first:
+      213: 7971935421578462937
+    second: UI_QuickTimeEvent_6
+  - first:
+      213: -4965498763442967963
+    second: UI_QuickTimeEvent_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 512
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UI_QuickTimeEvent_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3583
+        width: 3584
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6c98f570102ae60800000000000000
+      internalID: 7971935421578462937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_QuickTimeEvent_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3071
+        width: 3584
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acc160b4d3ec8084fb4b01e5659e2d44
+      internalID: 590985610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_QuickTimeEvent_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2559
+        width: 3584
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13184785ee5cbfe4981e59d25ed80636
+      internalID: 1382652163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_QuickTimeEvent_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2047
+        width: 3584
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b84d4d487a6d79445a4e512f09cb92c9
+      internalID: 440225753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_QuickTimeEvent_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1535
+        width: 1790
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96773481b7c7add41bd7c4f2db31e00d
+      internalID: -1928062714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_QuickTimeEvent_32
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1535
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0755bbec636ff96449e079907f5d8d7a
+      internalID: 1669309797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_QuickTimeEvent_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1023
+        width: 1790
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11f0495b42b398f43a4d988b7c16d6fc
+      internalID: 159826825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_QuickTimeEvent_38
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1023
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40240bb1c39b08344872597b4920cbbf
+      internalID: 564570472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a5b41afcadba50c4c9996443b9fa1345
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      UI_QuickTimeEvent_0: 1649277214921655548
+      UI_QuickTimeEvent_1: 3209019402310676626
+      UI_QuickTimeEvent_10: -727109611
+      UI_QuickTimeEvent_11: 1401437349
+      UI_QuickTimeEvent_12: 441651890
+      UI_QuickTimeEvent_13: 590985610
+      UI_QuickTimeEvent_14: 78673168
+      UI_QuickTimeEvent_15: 1902890154
+      UI_QuickTimeEvent_16: 1275589985
+      UI_QuickTimeEvent_17: 430748701
+      UI_QuickTimeEvent_18: 1426673988
+      UI_QuickTimeEvent_19: 681257769
+      UI_QuickTimeEvent_2: 2891203177317714199
+      UI_QuickTimeEvent_20: 1382652163
+      UI_QuickTimeEvent_21: -1644638735
+      UI_QuickTimeEvent_22: -616532938
+      UI_QuickTimeEvent_23: -1844027246
+      UI_QuickTimeEvent_24: 2039456084
+      UI_QuickTimeEvent_25: 976787198
+      UI_QuickTimeEvent_26: -160517222
+      UI_QuickTimeEvent_27: 440225753
+      UI_QuickTimeEvent_28: -1928062714
+      UI_QuickTimeEvent_29: -1077696427
+      UI_QuickTimeEvent_3: 4115903652956574747
+      UI_QuickTimeEvent_30: -186723443
+      UI_QuickTimeEvent_31: 735713344
+      UI_QuickTimeEvent_32: 1669309797
+      UI_QuickTimeEvent_33: -706226171
+      UI_QuickTimeEvent_34: 159826825
+      UI_QuickTimeEvent_35: 1216007623
+      UI_QuickTimeEvent_36: 1050592693
+      UI_QuickTimeEvent_37: -608119319
+      UI_QuickTimeEvent_38: 564570472
+      UI_QuickTimeEvent_39: -1043513971
+      UI_QuickTimeEvent_4: 214699688237790951
+      UI_QuickTimeEvent_5: -6467232645690395850
+      UI_QuickTimeEvent_6: 7971935421578462937
+      UI_QuickTimeEvent_7: -4965498763442967963
+      UI_QuickTimeEvent_8: -1340231191
+      UI_QuickTimeEvent_9: 650580426
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

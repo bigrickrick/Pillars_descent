@@ -1,0 +1,1604 @@
+fileFormatVersion: 2
+guid: 2c574ef87e97f0242b95f146affd379a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4618670979998311371
+    second: Icon_QuickTimeEvent_0
+  - first:
+      213: 9070520397611007419
+    second: Icon_QuickTimeEvent_1
+  - first:
+      213: 3463657326322489388
+    second: Icon_QuickTimeEvent_2
+  - first:
+      213: -8824601135473005352
+    second: Icon_QuickTimeEvent_3
+  - first:
+      213: -7611144936281964290
+    second: Icon_QuickTimeEvent_4
+  - first:
+      213: -6774024066779893976
+    second: Icon_QuickTimeEvent_5
+  - first:
+      213: -803857813495259500
+    second: Icon_QuickTimeEvent_6
+  - first:
+      213: -966554229205191986
+    second: Icon_QuickTimeEvent_7
+  - first:
+      213: 2426850953990993906
+    second: Icon_QuickTimeEvent_8
+  - first:
+      213: -1633841101299343000
+    second: Icon_QuickTimeEvent_9
+  - first:
+      213: 9033936334650365277
+    second: Icon_QuickTimeEvent_10
+  - first:
+      213: 6168463534374918216
+    second: Icon_QuickTimeEvent_11
+  - first:
+      213: -4299451889609422818
+    second: Icon_QuickTimeEvent_12
+  - first:
+      213: 3532167651032145504
+    second: Icon_QuickTimeEvent_13
+  - first:
+      213: 612662813657732149
+    second: Icon_QuickTimeEvent_14
+  - first:
+      213: 7527361428706327084
+    second: Icon_QuickTimeEvent_15
+  - first:
+      213: -3950289859970982893
+    second: Icon_QuickTimeEvent_16
+  - first:
+      213: -7713370893846461596
+    second: Icon_QuickTimeEvent_17
+  - first:
+      213: 3061978294414371541
+    second: Icon_QuickTimeEvent_18
+  - first:
+      213: 560570462156814700
+    second: Icon_QuickTimeEvent_19
+  - first:
+      213: 2191759194323797759
+    second: Icon_QuickTimeEvent_20
+  - first:
+      213: -4738500827598277981
+    second: Icon_QuickTimeEvent_21
+  - first:
+      213: -1863321112455487291
+    second: Icon_QuickTimeEvent_22
+  - first:
+      213: -4042567652358130706
+    second: Icon_QuickTimeEvent_23
+  - first:
+      213: 4282715696965847400
+    second: Icon_QuickTimeEvent_24
+  - first:
+      213: 2305201806005585433
+    second: Icon_QuickTimeEvent_25
+  - first:
+      213: 9023817398806010695
+    second: Icon_QuickTimeEvent_26
+  - first:
+      213: 107100075556609764
+    second: Icon_QuickTimeEvent_27
+  - first:
+      213: 1628527134082510714
+    second: Icon_QuickTimeEvent_28
+  - first:
+      213: 7490347296244215305
+    second: Icon_QuickTimeEvent_29
+  - first:
+      213: 3841392683516419010
+    second: Icon_QuickTimeEvent_30
+  - first:
+      213: 3584949219344953767
+    second: Icon_QuickTimeEvent_31
+  - first:
+      213: 2532636348757010694
+    second: Icon_QuickTimeEvent_32
+  - first:
+      213: 5319285062914843316
+    second: Icon_QuickTimeEvent_33
+  - first:
+      213: 4828542653795233001
+    second: Icon_QuickTimeEvent_34
+  - first:
+      213: -8995956770588312770
+    second: Icon_QuickTimeEvent_35
+  - first:
+      213: -6434331342899898063
+    second: Icon_QuickTimeEvent_36
+  - first:
+      213: 2672627591559331430
+    second: Icon_QuickTimeEvent_37
+  - first:
+      213: 8420280622685576096
+    second: Icon_QuickTimeEvent_38
+  - first:
+      213: -5528693796992932124
+    second: Icon_QuickTimeEvent_39
+  - first:
+      213: -138008660628728913
+    second: Icon_QuickTimeEvent_40
+  - first:
+      213: 5691093161183911033
+    second: Icon_QuickTimeEvent_41
+  - first:
+      213: -2036308230465736784
+    second: Icon_QuickTimeEvent_42
+  - first:
+      213: 2265274561684593348
+    second: Icon_QuickTimeEvent_43
+  - first:
+      213: 3639145825613096696
+    second: Icon_QuickTimeEvent_44
+  - first:
+      213: -6495660483075762023
+    second: Icon_QuickTimeEvent_45
+  - first:
+      213: 9215706005790384430
+    second: Icon_QuickTimeEvent_46
+  - first:
+      213: 6456134734215832129
+    second: Icon_QuickTimeEvent_47
+  - first:
+      213: -9116925496154147155
+    second: Icon_QuickTimeEvent_48
+  - first:
+      213: -5765183326604248386
+    second: Icon_QuickTimeEvent_49
+  - first:
+      213: 3072810833860819018
+    second: Icon_QuickTimeEvent_50
+  - first:
+      213: -3699077377301535125
+    second: Icon_QuickTimeEvent_51
+  - first:
+      213: -7676736024642689293
+    second: Icon_QuickTimeEvent_52
+  - first:
+      213: 4971057018027956303
+    second: Icon_QuickTimeEvent_53
+  - first:
+      213: -1002464420060357650
+    second: Icon_QuickTimeEvent_54
+  - first:
+      213: -8263753400201665795
+    second: Icon_QuickTimeEvent_55
+  - first:
+      213: -3488621655178267240
+    second: Icon_QuickTimeEvent_56
+  - first:
+      213: -527058186284644746
+    second: Icon_QuickTimeEvent_57
+  - first:
+      213: 3012334927561909134
+    second: Icon_QuickTimeEvent_58
+  - first:
+      213: -3406548952087876004
+    second: Icon_QuickTimeEvent_59
+  - first:
+      213: 6540184476882068109
+    second: Icon_QuickTimeEvent_60
+  - first:
+      213: -165133485313037637
+    second: Icon_QuickTimeEvent_61
+  - first:
+      213: 3057455886927283648
+    second: Icon_QuickTimeEvent_62
+  - first:
+      213: 5989847345730899052
+    second: Icon_QuickTimeEvent_63
+  - first:
+      213: 4357012793933907949
+    second: Icon_QuickTimeEvent_64
+  - first:
+      213: 5066790658970622193
+    second: Icon_QuickTimeEvent_65
+  - first:
+      213: 3559838040957674872
+    second: Icon_QuickTimeEvent_66
+  - first:
+      213: 4720342350076911464
+    second: Icon_QuickTimeEvent_67
+  - first:
+      213: 1234649708473764419
+    second: Icon_QuickTimeEvent_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 512
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3583
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c9bc6e63f27efb0800000000000000
+      internalID: -4618670979998311371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3583
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdf9837e36f0ed70800000000000000
+      internalID: 9070520397611007419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3583
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28912facf1611030800000000000000
+      internalID: 3463657326322489388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3583
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc6f93a508b88580800000000000000
+      internalID: -8824601135473005352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3583
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef086ea8108cf5690800000000000000
+      internalID: -7611144936281964290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3583
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f23a76005ddf1a0800000000000000
+      internalID: -6774024066779893976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3583
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e51b0e39f18d4f0800000000000000
+      internalID: -803857813495259500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 3583
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2b210bc0c1692f0800000000000000
+      internalID: -966554229205191986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3071
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7737ba518eda120800000000000000
+      internalID: 2426850953990993906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_9
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3071
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861ae91cc2e6359e0800000000000000
+      internalID: -1633841101299343000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3071
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5554568b3dfe5d70800000000000000
+      internalID: 9033936334650365277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_11
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3071
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8481e5017e8ca9550800000000000000
+      internalID: 6168463534374918216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_12
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3071
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18c2fe29474554c0800000000000000
+      internalID: -4299451889609422818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_13
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3071
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e95eea3c7c40130800000000000000
+      internalID: 3532167651032145504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_14
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 3071
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534192f359d908800800000000000000
+      internalID: 612662813657732149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_15
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 3071
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a7406765f867860800000000000000
+      internalID: 7527361428706327084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_16
+      rect:
+        serializedVersion: 2
+        x: 4097
+        y: 3071
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c1a984d40cd29c0800000000000000
+      internalID: -3950289859970982893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_17
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 3071
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 195, y: 195, z: 195, w: 195}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463c17b0a0a94f490800000000000000
+      internalID: -7713370893846461596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_18
+      rect:
+        serializedVersion: 2
+        x: 5120
+        y: 3071
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da668429055e7a20800000000000000
+      internalID: 3061978294414371541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_19
+      rect:
+        serializedVersion: 2
+        x: 5632
+        y: 3071
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69fe648ddb87c700800000000000000
+      internalID: 560570462156814700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2559
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6cdd2ff51ba6e10800000000000000
+      internalID: 2191759194323797759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_21
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2559
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a23c1b5a967d3eb0800000000000000
+      internalID: -4738500827598277981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_22
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2559
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0ea9d02572426e0800000000000000
+      internalID: -1863321112455487291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_23
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2559
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee375bc732ae5e7c0800000000000000
+      internalID: -4042567652358130706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_24
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2559
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86983af4c334f6b30800000000000000
+      internalID: 4282715696965847400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_25
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2559
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9164d8e34d8bdff10800000000000000
+      internalID: 2305201806005585433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_26
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2559
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b52dd2d1a0b3d70800000000000000
+      internalID: 9023817398806010695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_27
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 2559
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee18f683fe7c7100800000000000000
+      internalID: 107100075556609764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_28
+      rect:
+        serializedVersion: 2
+        x: 4096
+        y: 2559
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fa216dcc0b99610800000000000000
+      internalID: 1628527134082510714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_29
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 2559
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ea1fc2e2f03f760800000000000000
+      internalID: 7490347296244215305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_30
+      rect:
+        serializedVersion: 2
+        x: 5120
+        y: 2559
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbd7c70b4e5f4530800000000000000
+      internalID: 3841392683516419010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2047
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1bed4325c40c130800000000000000
+      internalID: 3584949219344953767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_32
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2047
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60967e8375bb52320800000000000000
+      internalID: 2532636348757010694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_33
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2047
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2a41af495e1d940800000000000000
+      internalID: 5319285062914843316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_34
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2047
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec694ef5fd620340800000000000000
+      internalID: 4828542653795233001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_35
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2047
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b3052daf0f72380800000000000000
+      internalID: -8995956770588312770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_36
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 2047
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1391a43fbb9a4b6a0800000000000000
+      internalID: -6434331342899898063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_37
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 2047
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e3dc362a4171520800000000000000
+      internalID: 2672627591559331430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_38
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 2047
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab57402d98dad470800000000000000
+      internalID: 8420280622685576096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_39
+      rect:
+        serializedVersion: 2
+        x: 4096
+        y: 2047
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6a45ea8422643b0800000000000000
+      internalID: -5528693796992932124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1535
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa31c47bad1b51ef0800000000000000
+      internalID: -138008660628728913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_41
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1535
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c9500d313dafe40800000000000000
+      internalID: 5691093161183911033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_42
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1535
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfa2e504749db3e0800000000000000
+      internalID: -2036308230465736784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_43
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1535
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca50ff363fdf6f10800000000000000
+      internalID: 2265274561684593348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_44
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1535
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6a38de8d7d08230800000000000000
+      internalID: 3639145825613096696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_45
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1535
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9981ab4c437cad5a0800000000000000
+      internalID: -6495660483075762023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_46
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1535
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21e19d09c3c4ef70800000000000000
+      internalID: 9215706005790384430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_47
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1535
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142eefea55cc89950800000000000000
+      internalID: 6456134734215832129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_48
+      rect:
+        serializedVersion: 2
+        x: 4096
+        y: 1535
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6b706909c2a7180800000000000000
+      internalID: -9116925496154147155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_49
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 1535
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebabfb84f44fdffa0800000000000000
+      internalID: -5765183326604248386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_50
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 1023
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48fe364c21d4aa20800000000000000
+      internalID: 3072810833860819018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_51
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 1023
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66224159bc3aacc0800000000000000
+      internalID: -3699077377301535125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_52
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 1023
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f66ab83241c67590800000000000000
+      internalID: -7676736024642689293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_53
+      rect:
+        serializedVersion: 2
+        x: 4096
+        y: 1023
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48d4c5250ebcf440800000000000000
+      internalID: 4971057018027956303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_QuickTimeEvent_54
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 1023
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb9556dbe78612f0800000000000000
+      internalID: -1002464420060357650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cc63911da77c43941b512f33290149c3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Icon_QuickTimeEvent_0: -4618670979998311371
+      Icon_QuickTimeEvent_1: 9070520397611007419
+      Icon_QuickTimeEvent_10: 9033936334650365277
+      Icon_QuickTimeEvent_11: 6168463534374918216
+      Icon_QuickTimeEvent_12: -4299451889609422818
+      Icon_QuickTimeEvent_13: 3532167651032145504
+      Icon_QuickTimeEvent_14: 612662813657732149
+      Icon_QuickTimeEvent_15: 7527361428706327084
+      Icon_QuickTimeEvent_16: -3950289859970982893
+      Icon_QuickTimeEvent_17: -7713370893846461596
+      Icon_QuickTimeEvent_18: 3061978294414371541
+      Icon_QuickTimeEvent_19: 560570462156814700
+      Icon_QuickTimeEvent_2: 3463657326322489388
+      Icon_QuickTimeEvent_20: 2191759194323797759
+      Icon_QuickTimeEvent_21: -4738500827598277981
+      Icon_QuickTimeEvent_22: -1863321112455487291
+      Icon_QuickTimeEvent_23: -4042567652358130706
+      Icon_QuickTimeEvent_24: 4282715696965847400
+      Icon_QuickTimeEvent_25: 2305201806005585433
+      Icon_QuickTimeEvent_26: 9023817398806010695
+      Icon_QuickTimeEvent_27: 107100075556609764
+      Icon_QuickTimeEvent_28: 1628527134082510714
+      Icon_QuickTimeEvent_29: 7490347296244215305
+      Icon_QuickTimeEvent_3: -8824601135473005352
+      Icon_QuickTimeEvent_30: 3841392683516419010
+      Icon_QuickTimeEvent_31: 3584949219344953767
+      Icon_QuickTimeEvent_32: 2532636348757010694
+      Icon_QuickTimeEvent_33: 5319285062914843316
+      Icon_QuickTimeEvent_34: 4828542653795233001
+      Icon_QuickTimeEvent_35: -8995956770588312770
+      Icon_QuickTimeEvent_36: -6434331342899898063
+      Icon_QuickTimeEvent_37: 2672627591559331430
+      Icon_QuickTimeEvent_38: 8420280622685576096
+      Icon_QuickTimeEvent_39: -5528693796992932124
+      Icon_QuickTimeEvent_4: -7611144936281964290
+      Icon_QuickTimeEvent_40: -138008660628728913
+      Icon_QuickTimeEvent_41: 5691093161183911033
+      Icon_QuickTimeEvent_42: -2036308230465736784
+      Icon_QuickTimeEvent_43: 2265274561684593348
+      Icon_QuickTimeEvent_44: 3639145825613096696
+      Icon_QuickTimeEvent_45: -6495660483075762023
+      Icon_QuickTimeEvent_46: 9215706005790384430
+      Icon_QuickTimeEvent_47: 6456134734215832129
+      Icon_QuickTimeEvent_48: -9116925496154147155
+      Icon_QuickTimeEvent_49: -5765183326604248386
+      Icon_QuickTimeEvent_5: -6774024066779893976
+      Icon_QuickTimeEvent_50: 3072810833860819018
+      Icon_QuickTimeEvent_51: -3699077377301535125
+      Icon_QuickTimeEvent_52: -7676736024642689293
+      Icon_QuickTimeEvent_53: 4971057018027956303
+      Icon_QuickTimeEvent_54: -1002464420060357650
+      Icon_QuickTimeEvent_6: -803857813495259500
+      Icon_QuickTimeEvent_7: -966554229205191986
+      Icon_QuickTimeEvent_8: 2426850953990993906
+      Icon_QuickTimeEvent_9: -1633841101299343000
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
