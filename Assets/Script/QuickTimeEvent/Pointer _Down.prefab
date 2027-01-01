@@ -16,6 +16,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pointer _Down
       objectReference: {fileID: 0}
+    - target: {fileID: 6731422224368281209, guid: 147e01e620ae8d141bd6f18898aa677c, type: 3}
+      propertyPath: input
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 8571190296680045911, guid: 147e01e620ae8d141bd6f18898aa677c, type: 3}
       propertyPath: m_Sprite
       value: 

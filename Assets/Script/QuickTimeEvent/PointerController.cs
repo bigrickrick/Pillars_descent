@@ -11,12 +11,13 @@ public class PointerController : MonoBehaviour
     public Transform pointA; // Reference to the starting point
     public Transform pointB; // Reference to the ending point
     public RectTransform safeZone; // Reference to the safe zone RectTransform
-    public float moveSpeed = 100f; // Speed of the pointer movement
+    public float moveSpeed = 1200f; // Speed of the pointer movement
 
     private float direction = 1f; // 1 for moving towards B, -1 for moving towards 
     public RectTransform pointerTransform;
     private Vector3 targetPosition;
 
+    public QTEInput input;
     private RectTransform hitboxVisual;
 
     void Start()
@@ -26,6 +27,7 @@ public class PointerController : MonoBehaviour
 
         targetPosition = pointB.position;
 
+        moveSpeed = 1200f;
         if (this.GetComponent<SpriteOutlineEffect>() == null)
         {
             this.AddComponent<SpriteOutlineEffect>();
@@ -39,6 +41,7 @@ public class PointerController : MonoBehaviour
         //Make the pointer red to check the buffer of the safezone. Use only for testing
         if (InSafeZone())
         {
+
            MakePointerRedFailure();
         }
         

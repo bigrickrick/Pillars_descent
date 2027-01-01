@@ -6,5 +6,6 @@ public enum QTEInput
     Left,
     Right,
     Up,
-    Down
+    Down,
+    none
 }

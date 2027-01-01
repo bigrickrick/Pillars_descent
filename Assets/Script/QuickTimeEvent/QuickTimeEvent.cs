@@ -23,24 +23,45 @@ public class QuickTimeEvent : MonoBehaviour
     private float KeyPressDelayTime = 0f;
     private bool qteFinished = false;
 
-    
+    //Number of successfull press
     private int success = 0;
 
+    //Number of failed press
+    private int failure = 0;
+
+    
     public static QuickTimeEvent Instance;
     public void Start()
     {
         Instance = this;
-        SetUpPointerType(Pointer_prefab_Space);
+        SetUpAllPointers();
         //CreateQuickTime();
     }
 
+    private void SetUpAllPointers()
+    {
+        SetUpPointerType(Pointer_prefab_Space);
+        SetUpPointerType(Pointer_prefab_Up);
+        SetUpPointerType(Pointer_prefab_Down);
+        SetUpPointerType(Pointer_prefab_Left);
+        SetUpPointerType(Pointer_prefab_Right);
+    }
     private void SetUpPointerType(PointerController pointer)
     {
         pointer.pointA = pointA;
         pointer.pointB = pointB;
         pointer.safeZone = safeZone;
     }
-   
+
+    public void IncreaseFailure()
+    {
+        failure++;
+    }
+
+    public void IncreaseSucccess()
+    {
+        success++;
+    }
 
     public IEnumerator CreateQuickTime()
     {
@@ -77,26 +98,29 @@ public class QuickTimeEvent : MonoBehaviour
     }
     public void Update()
     {
-        if (Keyboard.current.spaceKey.wasPressedThisFrame && Time.time >= KeyPressDelayTime)
+        if (GameInput.Instance.KeyWasPressed() && Time.time >= KeyPressDelayTime)
         {
             KeyPressDelayTime = Time.time + KeyCooldown;
-            CheckSuccess();
+            QTEInput key = GameInput.Instance.GetPress();
+            CheckSuccess(key);
         }
         if(spawnedPointers.Count !=0)
         {
             PointerController pointer = spawnedPointers[0];
             if (pointer.transform.position == pointB.position)
             {
+                IncreaseFailure();
+                Debug.Log("Failed input: " + spawnedPointers[0].input);
                 spawnedPointers.RemoveAt(0);
                 Destroy(pointer.gameObject);
-                Debug.Log("Fail");
+                
                 
 
             }
         }
         
     }
-  
+    
 
     private IEnumerator CreatePointers(List<TimedInput> inputs)
     {
@@ -158,10 +182,11 @@ public class QuickTimeEvent : MonoBehaviour
 
         if (pointer.InSafeZone())
         {
+            spawnedPointers[0].moveSpeed = 0;
             spawnedPointers.RemoveAt(0);
             Destroy(pointer.gameObject);
 
-            success++;
+            IncreaseSucccess();
 
             Debug.Log("Successful QTE!");
 
@@ -173,4 +198,39 @@ public class QuickTimeEvent : MonoBehaviour
 
         return false;
     }
+
+    public bool CheckSuccess(QTEInput key)
+    {
+        if (spawnedPointers.Count == 0)
+            return false;
+
+        PointerController pointer = spawnedPointers[0];
+
+        if (pointer == null)
+        {
+            spawnedPointers.RemoveAt(0);
+            return false;
+        }
+
+        if (pointer.InSafeZone()&& key==pointer.input)
+        {
+            spawnedPointers[0].moveSpeed = 0;
+            spawnedPointers.RemoveAt(0);
+            Destroy(pointer.gameObject);
+
+            IncreaseSucccess();
+
+            Debug.Log("Successful QTE! "+"Input: "+key);
+
+
+
+            return true;
+        }
+
+
+        return false;
+    }
+
+
+
 }

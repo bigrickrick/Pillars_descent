@@ -16,14 +16,10 @@ MonoBehaviour:
   Name: MeleeStrike
   ActionType: 0
   Inputs:
+  - input: 2
+    delayAfter: 0.2
+  - input: 2
+    delayAfter: 0.5
   - input: 0
     delayAfter: 0.2
-  - input: 0
-    delayAfter: 0.5
-  - input: 0
-    delayAfter: 0.2
-  - input: 0
-    delayAfter: 0.5
-  - input: 0
-    delayAfter: 0.5
   Damage: 10

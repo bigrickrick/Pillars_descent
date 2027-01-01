@@ -14,7 +14,11 @@ PrefabInstance:
       objectReference: {fileID: 8750321442136496771, guid: 2f0004d155337e94f8af3527bb8c1a8b, type: 3}
     - target: {fileID: 4053033009206485274, guid: 147e01e620ae8d141bd6f18898aa677c, type: 3}
       propertyPath: m_Name
-      value: Pointer Space
+      value: Pointer_Space
+      objectReference: {fileID: 0}
+    - target: {fileID: 6731422224368281209, guid: 147e01e620ae8d141bd6f18898aa677c, type: 3}
+      propertyPath: moveSpeed
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8571190296680045911, guid: 147e01e620ae8d141bd6f18898aa677c, type: 3}
       propertyPath: m_Sprite
