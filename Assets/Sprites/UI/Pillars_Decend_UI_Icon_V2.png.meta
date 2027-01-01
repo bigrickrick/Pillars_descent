@@ -1,0 +1,2162 @@
+fileFormatVersion: 2
+guid: 2b40add6e8507ea42b873e5fa44b71fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4684374223210423368
+    second: Pillars_Decend_UI_Icon_V2_0
+  - first:
+      213: -8644732546563961324
+    second: Pillars_Decend_UI_Icon_V2_1
+  - first:
+      213: 9149123873906769456
+    second: Pillars_Decend_UI_Icon_V2_2
+  - first:
+      213: 622504555035577515
+    second: Pillars_Decend_UI_Icon_V2_3
+  - first:
+      213: -5910960528811319007
+    second: Pillars_Decend_UI_Icon_V2_4
+  - first:
+      213: 5631931219152101711
+    second: Pillars_Decend_UI_Icon_V2_5
+  - first:
+      213: 994500337821693346
+    second: Pillars_Decend_UI_Icon_V2_6
+  - first:
+      213: 7724146204612686645
+    second: Pillars_Decend_UI_Icon_V2_7
+  - first:
+      213: 6670158344287674272
+    second: Pillars_Decend_UI_Icon_V2_8
+  - first:
+      213: -8336382545269446697
+    second: Pillars_Decend_UI_Icon_V2_9
+  - first:
+      213: 7834293316689257432
+    second: Pillars_Decend_UI_Icon_V2_10
+  - first:
+      213: 412458832041519945
+    second: Pillars_Decend_UI_Icon_V2_11
+  - first:
+      213: 367779196615522696
+    second: Pillars_Decend_UI_Icon_V2_12
+  - first:
+      213: -2737663330415025096
+    second: Pillars_Decend_UI_Icon_V2_13
+  - first:
+      213: -936784800063335226
+    second: Pillars_Decend_UI_Icon_V2_14
+  - first:
+      213: -6849610985185444480
+    second: Pillars_Decend_UI_Icon_V2_15
+  - first:
+      213: -2608095791678798479
+    second: Pillars_Decend_UI_Icon_V2_16
+  - first:
+      213: 1561232635194405188
+    second: Pillars_Decend_UI_Icon_V2_17
+  - first:
+      213: -2412668271396250777
+    second: Pillars_Decend_UI_Icon_V2_18
+  - first:
+      213: -1446812074355002959
+    second: Pillars_Decend_UI_Icon_V2_19
+  - first:
+      213: -7260326745025078326
+    second: Pillars_Decend_UI_Icon_V2_20
+  - first:
+      213: 574268664457057326
+    second: Pillars_Decend_UI_Icon_V2_21
+  - first:
+      213: 3101285969148597124
+    second: Pillars_Decend_UI_Icon_V2_22
+  - first:
+      213: -5990785135041629036
+    second: Pillars_Decend_UI_Icon_V2_23
+  - first:
+      213: -2349374450493724090
+    second: Pillars_Decend_UI_Icon_V2_24
+  - first:
+      213: 9063802276074916547
+    second: Pillars_Decend_UI_Icon_V2_25
+  - first:
+      213: 50963447479515369
+    second: Pillars_Decend_UI_Icon_V2_26
+  - first:
+      213: 2961088028399710795
+    second: Pillars_Decend_UI_Icon_V2_27
+  - first:
+      213: -795687419926468005
+    second: Pillars_Decend_UI_Icon_V2_28
+  - first:
+      213: 1185562583540792549
+    second: Pillars_Decend_UI_Icon_V2_29
+  - first:
+      213: -4367338744119334087
+    second: Pillars_Decend_UI_Icon_V2_30
+  - first:
+      213: -4591454874863343361
+    second: Pillars_Decend_UI_Icon_V2_31
+  - first:
+      213: -8552725917039552030
+    second: Pillars_Decend_UI_Icon_V2_32
+  - first:
+      213: 430351913648284346
+    second: Pillars_Decend_UI_Icon_V2_33
+  - first:
+      213: 4604277023929135335
+    second: Pillars_Decend_UI_Icon_V2_34
+  - first:
+      213: -3256602530783138035
+    second: Pillars_Decend_UI_Icon_V2_35
+  - first:
+      213: 8541231500458277908
+    second: Pillars_Decend_UI_Icon_V2_36
+  - first:
+      213: -5774396593627769993
+    second: Pillars_Decend_UI_Icon_V2_37
+  - first:
+      213: 6550015412901975450
+    second: Pillars_Decend_UI_Icon_V2_38
+  - first:
+      213: -6485491809653668253
+    second: Pillars_Decend_UI_Icon_V2_39
+  - first:
+      213: 5922916443173042070
+    second: Pillars_Decend_UI_Icon_V2_40
+  - first:
+      213: -6562800505243396177
+    second: Pillars_Decend_UI_Icon_V2_41
+  - first:
+      213: -5138409636108233639
+    second: Pillars_Decend_UI_Icon_V2_42
+  - first:
+      213: -4260478889055516371
+    second: Pillars_Decend_UI_Icon_V2_43
+  - first:
+      213: -8606908217930128770
+    second: Pillars_Decend_UI_Icon_V2_44
+  - first:
+      213: -7215644387168915670
+    second: Pillars_Decend_UI_Icon_V2_45
+  - first:
+      213: 1570944156720881532
+    second: Pillars_Decend_UI_Icon_V2_46
+  - first:
+      213: 2630468198427934163
+    second: Pillars_Decend_UI_Icon_V2_47
+  - first:
+      213: 85991041154960855
+    second: Pillars_Decend_UI_Icon_V2_48
+  - first:
+      213: -123308045680926083
+    second: Pillars_Decend_UI_Icon_V2_49
+  - first:
+      213: -701379091893002828
+    second: Pillars_Decend_UI_Icon_V2_50
+  - first:
+      213: -1985362557568017378
+    second: Pillars_Decend_UI_Icon_V2_51
+  - first:
+      213: -3787469875923203890
+    second: Pillars_Decend_UI_Icon_V2_52
+  - first:
+      213: 3175878427652019779
+    second: Pillars_Decend_UI_Icon_V2_53
+  - first:
+      213: 1093173098183719327
+    second: Pillars_Decend_UI_Icon_V2_54
+  - first:
+      213: -2866201051406683808
+    second: Pillars_Decend_UI_Icon_V2_55
+  - first:
+      213: 8270678295100996568
+    second: Pillars_Decend_UI_Icon_V2_56
+  - first:
+      213: -3385093369470672231
+    second: Pillars_Decend_UI_Icon_V2_57
+  - first:
+      213: 5760833739632549378
+    second: Pillars_Decend_UI_Icon_V2_58
+  - first:
+      213: 751431796874011864
+    second: Pillars_Decend_UI_Icon_V2_59
+  - first:
+      213: -7969473110395941892
+    second: Pillars_Decend_UI_Icon_V2_60
+  - first:
+      213: 2442387597198333406
+    second: Pillars_Decend_UI_Icon_V2_61
+  - first:
+      213: 3719170526387665361
+    second: Pillars_Decend_UI_Icon_V2_62
+  - first:
+      213: -8436542356110752792
+    second: Pillars_Decend_UI_Icon_V2_63
+  - first:
+      213: -3277794488652676099
+    second: Pillars_Decend_UI_Icon_V2_64
+  - first:
+      213: -8165047657271979343
+    second: Pillars_Decend_UI_Icon_V2_65
+  - first:
+      213: 4716331611502103391
+    second: Pillars_Decend_UI_Icon_V2_66
+  - first:
+      213: 6450487600848264340
+    second: Pillars_Decend_UI_Icon_V2_67
+  - first:
+      213: 3963382508406189975
+    second: Pillars_Decend_UI_Icon_V2_68
+  - first:
+      213: -4647555821817846755
+    second: Pillars_Decend_UI_Icon_V2_69
+  - first:
+      213: 8698344351958028577
+    second: Pillars_Decend_UI_Icon_V2_70
+  - first:
+      213: -2300970216736099674
+    second: Pillars_Decend_UI_Icon_V2_71
+  - first:
+      213: -5972735299518677322
+    second: Pillars_Decend_UI_Icon_V2_72
+  - first:
+      213: 2129770672157111751
+    second: Pillars_Decend_UI_Icon_V2_73
+  - first:
+      213: -5284754781177623314
+    second: Pillars_Decend_UI_Icon_V2_74
+  - first:
+      213: 5455710504139964244
+    second: Pillars_Decend_UI_Icon_V2_75
+  - first:
+      213: 4621255895631027365
+    second: Pillars_Decend_UI_Icon_V2_76
+  - first:
+      213: 8540547313310222831
+    second: Pillars_Decend_UI_Icon_V2_77
+  - first:
+      213: -1511727387681482054
+    second: Pillars_Decend_UI_Icon_V2_78
+  - first:
+      213: 7809368662871497640
+    second: Pillars_Decend_UI_Icon_V2_79
+  - first:
+      213: 7394929273436464043
+    second: Pillars_Decend_UI_Icon_V2_80
+  - first:
+      213: 8425667602970648459
+    second: Pillars_Decend_UI_Icon_V2_81
+  - first:
+      213: -45719798642856746
+    second: Pillars_Decend_UI_Icon_V2_82
+  - first:
+      213: -2548918438568129486
+    second: Pillars_Decend_UI_Icon_V2_83
+  - first:
+      213: 684415227633514523
+    second: Pillars_Decend_UI_Icon_V2_84
+  - first:
+      213: 8485874510763893004
+    second: Pillars_Decend_UI_Icon_V2_85
+  - first:
+      213: 7028337279086614883
+    second: Pillars_Decend_UI_Icon_V2_86
+  - first:
+      213: -2178854837985176114
+    second: Pillars_Decend_UI_Icon_V2_87
+  - first:
+      213: 6430835858868494295
+    second: Pillars_Decend_UI_Icon_V2_88
+  - first:
+      213: -860152103572439168
+    second: Pillars_Decend_UI_Icon_V2_89
+  - first:
+      213: -5393448195151535175
+    second: Pillars_Decend_UI_Icon_V2_90
+  - first:
+      213: 747150009233216825
+    second: Pillars_Decend_UI_Icon_V2_91
+  - first:
+      213: -5121578665864070476
+    second: Pillars_Decend_UI_Icon_V2_92
+  - first:
+      213: -7144496229682722784
+    second: Pillars_Decend_UI_Icon_V2_93
+  - first:
+      213: 1132502905970921288
+    second: Pillars_Decend_UI_Icon_V2_94
+  - first:
+      213: 1019251981590841804
+    second: Pillars_Decend_UI_Icon_V2_95
+  - first:
+      213: 520997460534932651
+    second: Pillars_Decend_UI_Icon_V2_96
+  - first:
+      213: -5139718325592031756
+    second: Pillars_Decend_UI_Icon_V2_97
+  - first:
+      213: 1928756087964997467
+    second: Pillars_Decend_UI_Icon_V2_98
+  - first:
+      213: 4938965292204445312
+    second: Pillars_Decend_UI_Icon_V2_99
+  - first:
+      213: 1600731395844179984
+    second: Pillars_Decend_UI_Icon_V2_100
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3839
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbdb8e7672cdfeb0800000000000000
+      internalID: -4684374223210423368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 3839
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e0cc7fc8db70880800000000000000
+      internalID: -8644732546563961324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3839
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e324e60b738fe70800000000000000
+      internalID: 9149123873906769456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3839
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac45f9389493a800800000000000000
+      internalID: 622504555035577515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3839
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121a8d677bc08fda0800000000000000
+      internalID: -5910960528811319007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 3839
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f416ef4ca93a82e40800000000000000
+      internalID: 5631931219152101711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3839
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a53ed4c9cc2dcd00800000000000000
+      internalID: 994500337821693346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_7
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 3839
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533fe1f7c0ea13b60800000000000000
+      internalID: 7724146204612686645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3583
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0afdfd29ca9219c50800000000000000
+      internalID: 6670158344287674272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 3583
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7a27d3e383f4c80800000000000000
+      internalID: -8336382545269446697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3583
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3ea7f734009bc60800000000000000
+      internalID: 7834293316689257432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_11
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3583
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94bae485f1959b500800000000000000
+      internalID: 412458832041519945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_12
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3583
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889fb021b3d9a1500800000000000000
+      internalID: 367779196615522696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_13
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 3583
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834effba4bdd10ad0800000000000000
+      internalID: -2737663330415025096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_14
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3583
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c45d39003fdff2f0800000000000000
+      internalID: -936784800063335226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_15
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 3583
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d786a891b41f0a0800000000000000
+      internalID: -6849610985185444480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_16
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3583
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1754bcc12be2ecbd0800000000000000
+      internalID: -2608095791678798479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_17
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 3583
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44172885fcc9aa510800000000000000
+      internalID: 1561232635194405188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_18
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3583
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b12927dfa748ed0800000000000000
+      internalID: -2412668271396250777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3327
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1f25b7514ebebe0800000000000000
+      internalID: -1446812074355002959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_20
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 3327
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb1381da432e3b90800000000000000
+      internalID: -7260326745025078326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_21
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3327
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24d996ce4638f700800000000000000
+      internalID: 574268664457057326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_22
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3327
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483510a582bf90b20800000000000000
+      internalID: 3101285969148597124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_23
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3327
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494372409a47cdca0800000000000000
+      internalID: -5990785135041629036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_24
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 3327
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a61f18268556fd0800000000000000
+      internalID: -2349374450493724090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_25
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3327
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca82d3e52819cd70800000000000000
+      internalID: 9063802276074916547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_26
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 3327
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8bb874cfe05b000800000000000000
+      internalID: 50963447479515369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_27
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3327
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b423d619fd5e71920800000000000000
+      internalID: 2961088028399710795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_28
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 3327
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a290fd18625f4f0800000000000000
+      internalID: -795687419926468005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_29
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3327
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec71fa63e6f37010800000000000000
+      internalID: 1185562583540792549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_30
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 3327
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b67f62d881463c0800000000000000
+      internalID: -4367338744119334087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3071
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8e88d2e10e740c0800000000000000
+      internalID: -4591454874863343361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_32
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 3071
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9949db71d9e4980800000000000000
+      internalID: -8552725917039552030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_33
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3071
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab26a6d09cae8f500800000000000000
+      internalID: 430351913648284346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_34
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3071
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0f9ca0f8da5ef30800000000000000
+      internalID: 4604277023929135335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_35
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3071
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f6802a0493ec2d0800000000000000
+      internalID: -3256602530783138035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_36
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 3071
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c3139dbcc888670800000000000000
+      internalID: 8541231500458277908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_37
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3071
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773579464e83ddfa0800000000000000
+      internalID: -5774396593627769993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_38
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 3071
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a951b57805456ea50800000000000000
+      internalID: 6550015412901975450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_39
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3071
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36643eb8f87eef5a0800000000000000
+      internalID: -6485491809653668253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_40
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3071
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69736a5cf1d623250800000000000000
+      internalID: 5922916443173042070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2815
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7963136bf3ce4a0800000000000000
+      internalID: -6562800505243396177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_42
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 2815
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954135119a3b0b8b0800000000000000
+      internalID: -5138409636108233639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_43
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2815
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d298bccf50dbfd4c0800000000000000
+      internalID: -4260478889055516371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_44
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2815
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7262efb39e1e8880800000000000000
+      internalID: -8606908217930128770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_45
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 2815
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f6145f8a1ecdb90800000000000000
+      internalID: -7215644387168915670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_46
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 2815
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7fd257236d1dc510800000000000000
+      internalID: 1570944156720881532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_47
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2815
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd3240c3ec418420800000000000000
+      internalID: 2630468198427934163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_48
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 2815
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd48e57560813100800000000000000
+      internalID: 85991041154960855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_49
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2815
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72ad3b5cfbe94ef0800000000000000
+      internalID: -123308045680926083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_50
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2815
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bdd4d69e633446f0800000000000000
+      internalID: -701379091893002828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_51
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 2559
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c1cc5d5439274e0800000000000000
+      internalID: -1985362557568017378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_52
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2559
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8ca18f634307bc0800000000000000
+      internalID: -3787469875923203890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_53
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 2559
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346560a7a9cf21c20800000000000000
+      internalID: 3175878427652019779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_54
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 2559
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99f043142bbb2f00800000000000000
+      internalID: 1093173098183719327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_55
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2559
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061bd0c54553938d0800000000000000
+      internalID: -2866201051406683808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_56
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2431
+        width: 896
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db3707e61a57c270800000000000000
+      internalID: 8270678295100996568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_57
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 2431
+        width: 896
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992ab25f38bb501d0800000000000000
+      internalID: -3385093369470672231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_58
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 2303
+        width: 896
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e12e493c792ff40800000000000000
+      internalID: 5760833739632549378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_59
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 2431
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4eb9dec3f9d6a00800000000000000
+      internalID: 751431796874011864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_60
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 2303
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb82df1e6eb66190800000000000000
+      internalID: -7969473110395941892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2303
+        width: 896
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e34b730d616bea80800000000000000
+      internalID: -8436542356110752792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_64
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2047
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3cf11774fe282d0800000000000000
+      internalID: -3277794488652676099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_65
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 2047
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b21b2e7a6cefae80800000000000000
+      internalID: -8165047657271979343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_66
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2047
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b478acc96c37140800000000000000
+      internalID: 4716331611502103391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_67
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2047
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c5f9cfb4cb48950800000000000000
+      internalID: 6450487600848264340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_68
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 2047
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f2c8a7463c00730800000000000000
+      internalID: 3963382508406189975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_69
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1791
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14afb69a90908fb0800000000000000
+      internalID: -4647555821817846755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_70
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1791
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121db703a1ab6b870800000000000000
+      internalID: 8698344351958028577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_71
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1791
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2f0b867cf4110e0800000000000000
+      internalID: -2300970216736099674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_72
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1791
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6beb0c6d3e49c1da0800000000000000
+      internalID: -5972735299518677322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_73
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1791
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c538fe64277e8d10800000000000000
+      internalID: 2129770672157111751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_74
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1791
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec4cdeb687c8a6b0800000000000000
+      internalID: -5284754781177623314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_75
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1791
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45f31a44cc396bb40800000000000000
+      internalID: 5455710504139964244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pillars_Decend_UI_Icon_V2_76
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1791
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac544ba0cff12040800000000000000
+      internalID: 4621255895631027365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b2356fb2907249341b25e5d55183bf2c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pillars_Decend_UI_Icon_V2_0: -4684374223210423368
+      Pillars_Decend_UI_Icon_V2_1: -8644732546563961324
+      Pillars_Decend_UI_Icon_V2_10: 7834293316689257432
+      Pillars_Decend_UI_Icon_V2_11: 412458832041519945
+      Pillars_Decend_UI_Icon_V2_12: 367779196615522696
+      Pillars_Decend_UI_Icon_V2_13: -2737663330415025096
+      Pillars_Decend_UI_Icon_V2_14: -936784800063335226
+      Pillars_Decend_UI_Icon_V2_15: -6849610985185444480
+      Pillars_Decend_UI_Icon_V2_16: -2608095791678798479
+      Pillars_Decend_UI_Icon_V2_17: 1561232635194405188
+      Pillars_Decend_UI_Icon_V2_18: -2412668271396250777
+      Pillars_Decend_UI_Icon_V2_19: -1446812074355002959
+      Pillars_Decend_UI_Icon_V2_2: 9149123873906769456
+      Pillars_Decend_UI_Icon_V2_20: -7260326745025078326
+      Pillars_Decend_UI_Icon_V2_21: 574268664457057326
+      Pillars_Decend_UI_Icon_V2_22: 3101285969148597124
+      Pillars_Decend_UI_Icon_V2_23: -5990785135041629036
+      Pillars_Decend_UI_Icon_V2_24: -2349374450493724090
+      Pillars_Decend_UI_Icon_V2_25: 9063802276074916547
+      Pillars_Decend_UI_Icon_V2_26: 50963447479515369
+      Pillars_Decend_UI_Icon_V2_27: 2961088028399710795
+      Pillars_Decend_UI_Icon_V2_28: -795687419926468005
+      Pillars_Decend_UI_Icon_V2_29: 1185562583540792549
+      Pillars_Decend_UI_Icon_V2_3: 622504555035577515
+      Pillars_Decend_UI_Icon_V2_30: -4367338744119334087
+      Pillars_Decend_UI_Icon_V2_31: -4591454874863343361
+      Pillars_Decend_UI_Icon_V2_32: -8552725917039552030
+      Pillars_Decend_UI_Icon_V2_33: 430351913648284346
+      Pillars_Decend_UI_Icon_V2_34: 4604277023929135335
+      Pillars_Decend_UI_Icon_V2_35: -3256602530783138035
+      Pillars_Decend_UI_Icon_V2_36: 8541231500458277908
+      Pillars_Decend_UI_Icon_V2_37: -5774396593627769993
+      Pillars_Decend_UI_Icon_V2_38: 6550015412901975450
+      Pillars_Decend_UI_Icon_V2_39: -6485491809653668253
+      Pillars_Decend_UI_Icon_V2_4: -5910960528811319007
+      Pillars_Decend_UI_Icon_V2_40: 5922916443173042070
+      Pillars_Decend_UI_Icon_V2_41: -6562800505243396177
+      Pillars_Decend_UI_Icon_V2_42: -5138409636108233639
+      Pillars_Decend_UI_Icon_V2_43: -4260478889055516371
+      Pillars_Decend_UI_Icon_V2_44: -8606908217930128770
+      Pillars_Decend_UI_Icon_V2_45: -7215644387168915670
+      Pillars_Decend_UI_Icon_V2_46: 1570944156720881532
+      Pillars_Decend_UI_Icon_V2_47: 2630468198427934163
+      Pillars_Decend_UI_Icon_V2_48: 85991041154960855
+      Pillars_Decend_UI_Icon_V2_49: -123308045680926083
+      Pillars_Decend_UI_Icon_V2_5: 5631931219152101711
+      Pillars_Decend_UI_Icon_V2_50: -701379091893002828
+      Pillars_Decend_UI_Icon_V2_51: -1985362557568017378
+      Pillars_Decend_UI_Icon_V2_52: -3787469875923203890
+      Pillars_Decend_UI_Icon_V2_53: 3175878427652019779
+      Pillars_Decend_UI_Icon_V2_54: 1093173098183719327
+      Pillars_Decend_UI_Icon_V2_55: -2866201051406683808
+      Pillars_Decend_UI_Icon_V2_56: 8270678295100996568
+      Pillars_Decend_UI_Icon_V2_57: -3385093369470672231
+      Pillars_Decend_UI_Icon_V2_58: 5760833739632549378
+      Pillars_Decend_UI_Icon_V2_59: 751431796874011864
+      Pillars_Decend_UI_Icon_V2_6: 994500337821693346
+      Pillars_Decend_UI_Icon_V2_60: -7969473110395941892
+      Pillars_Decend_UI_Icon_V2_61: 2442387597198333406
+      Pillars_Decend_UI_Icon_V2_62: 3719170526387665361
+      Pillars_Decend_UI_Icon_V2_63: -8436542356110752792
+      Pillars_Decend_UI_Icon_V2_64: -3277794488652676099
+      Pillars_Decend_UI_Icon_V2_65: -8165047657271979343
+      Pillars_Decend_UI_Icon_V2_66: 4716331611502103391
+      Pillars_Decend_UI_Icon_V2_67: 6450487600848264340
+      Pillars_Decend_UI_Icon_V2_68: 3963382508406189975
+      Pillars_Decend_UI_Icon_V2_69: -4647555821817846755
+      Pillars_Decend_UI_Icon_V2_7: 7724146204612686645
+      Pillars_Decend_UI_Icon_V2_70: 8698344351958028577
+      Pillars_Decend_UI_Icon_V2_71: -2300970216736099674
+      Pillars_Decend_UI_Icon_V2_72: -5972735299518677322
+      Pillars_Decend_UI_Icon_V2_73: 2129770672157111751
+      Pillars_Decend_UI_Icon_V2_74: -5284754781177623314
+      Pillars_Decend_UI_Icon_V2_75: 5455710504139964244
+      Pillars_Decend_UI_Icon_V2_76: 4621255895631027365
+      Pillars_Decend_UI_Icon_V2_8: 6670158344287674272
+      Pillars_Decend_UI_Icon_V2_9: -8336382545269446697
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
